@@ -17,8 +17,8 @@
 |[bVolumetricLightingEnable](bVolumetricLightingEnable)|[Godray Quality](Group-Godray-Quality)|-|
 |[iVolumetricLightingQuality](iVolumetricLightingQuality)|[Godray Quality](Group-Godray-Quality)|-|
 |[bSAOEnable](bSAOEnable)|[Ambient Occlusion](Ambient-Occlusion-Quality)|-|
-|[sAntiAliasing](sAntiAliasing)|[AntiAliasing](AntiAliasing-Quality)|-|
-|[iMaxAnisotropy](iMaxAnisotropy)|[iMaxAnisotropy](iMaxAnisotropy-Quality)|-|
+|[sAntiAliasing](sAntiAliasing)|[AntiAliasing]|-|
+|[iMaxAnisotropy](iMaxAnisotropy)|[iMaxAnisotropy]|-|
 |[iSize W](iSize-W)|[Resolution]|-|
 |[iSize H](iSize-H)|[Resolution]|-|
 |[sAntiAliasing](sAntiAliasing)|[AntiAliasing]|-|
