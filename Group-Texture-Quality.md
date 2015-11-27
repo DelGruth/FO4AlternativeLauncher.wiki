@@ -1,0 +1,3 @@
+|Setting|
+|-------|
+|[iTexMipMapSkip](Display-iTexMipMapSkip)|
