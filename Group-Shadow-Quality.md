@@ -1,0 +1,12 @@
+|Setting|Section|
+|-------|--------|
+|[iShadowMapResolution](Display-iShadowMapResolution)|Display|
+|[iMaxFocusShadows](iMaxFocusShadows)|Display|
+|[fBlendSplitDirShadow](fBlendSplitDirShadow)|Display|
+|[uiShadowFilter](uiShadowFilter)|Display|
+|[uiOrthoShadowFilter](uiOrthoShadowFilter)|Display|
+|[fShadowBiasScale](fShadowBiasScale)|Display|
+|[fShadowDistance](fShadowDistance)|Display|
+|[fBlendSplitDirShadow](fBlendSplitDirShadow)|Display|
+|[iDirShadowSplits](iDirShadowSplits)|Display|
+|[bSinglePassDirShadow](bSinglePassDirShadow)|Display|
