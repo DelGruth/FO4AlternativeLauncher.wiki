@@ -1,0 +1,9 @@
+|Setting|Section|
+|-------|-------|
+|[iMaxDecalsPerFrame](iMaxDecalsPerFrame)|Display|
+|[iMaxSkinDecalsPerFrame](iMaxSkinDecalsPerFrame)|Display|
+|[bDecals](bDecals)|Decals|
+|[bSkinnedDecals](bSkinnedDecals)|Decals|
+|[uMaxDecals](uMaxDecals)|Decals|
+|[uMaxSkinDecals](uMaxSkinDecals)|Decals|
+|[uMaxSkinDecalsPerActor](uMaxSkinDecalsPerActor)|Decals|
